@@ -1,0 +1,20 @@
+name: BerryTools
+version: 1.0.0
+main: pl.berrysmp.berrytools.BerryToolsPlugin
+api-version: '1.21.11'
+author: BerrySMP
+description: Admin GUI with fully enchanted tools and protective gear.
+
+commands:
+  berrytools:
+    description: Opens the BerryTools admin menu.
+    usage: /berrytools [reload]
+    aliases: [bt, btools]
+
+permissions:
+  berrytools.use:
+    description: Allows opening the BerryTools GUI and claiming items.
+    default: op
+  berrytools.admin:
+    description: Allows reloading BerryTools.
+    default: op

@@ -1,0 +1,13 @@
+settings:
+  # Liczba przedmiotów dodawanych jednorazowo po kliknięciu ODBIERZ.
+  # W tej wersji każdy przedmiot jest wydawany pojedynczo.
+  item-amount: 1
+
+messages:
+  prefix: "&8[&dBerryTools&8] "
+  no-permission: "&cNie masz uprawnień do BerryTools."
+  players-only: "&cTej komendy może użyć tylko gracz."
+  inventory-full: "&cNie masz wolnego miejsca w ekwipunku."
+  item-received: "&aOdebrano: &f{item}&a."
+  config-reloaded: "&aKonfiguracja BerryTools została przeładowana."
+  usage: "&7Użycie: &f/berrytools [reload]"
