@@ -48,7 +48,7 @@ public final class BerryToolsMenu implements Listener {
                         "&eKliknij, aby otworzyć.")));
         inventory.setItem(15, menuItem(Material.ELYTRA,
                 "&d&lSpecjalne",
-                List.of("&7Elytra i inne wyposażenie.", "",
+                List.of("&7Elytra, Spyglass i kompasy.", "",
                         "&eKliknij, aby otworzyć.")));
         inventory.setItem(22, menuItem(Material.BARRIER, "&cZamknij", List.of()));
         player.openInventory(inventory);

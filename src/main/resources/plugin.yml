@@ -1,9 +1,9 @@
 name: BerryTools
-version: 1.0.1
+version: 1.0.2
 main: pl.berrysmp.berrytools.BerryToolsPlugin
 api-version: '1.21.11'
 author: BerrySMP
-description: Admin GUI with fully enchanted tools and protective gear.
+description: Admin GUI with enchanted tools, protective gear and special utility items.
 
 commands:
   berrytools:

@@ -56,6 +56,12 @@ public final class GearCatalog {
 
         register("elytra", "&dElytra",
                 Material.ELYTRA, GearCategory.SPECIAL, "default");
+        register("spyglass", "&bSpyglass",
+                Material.SPYGLASS, GearCategory.SPECIAL, "default");
+        register("recovery_compass", "&dRecovery Compass",
+                Material.RECOVERY_COMPASS, GearCategory.SPECIAL, "default");
+        register("compass", "&fCompass",
+                Material.COMPASS, GearCategory.SPECIAL, "default");
     }
 
     private void register(String id, String displayName, Material material,

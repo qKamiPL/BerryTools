@@ -33,7 +33,7 @@ public final class BerryToolsPlugin extends JavaPlugin implements CommandExecuto
         getCommand("berrytools").setExecutor(this);
         getCommand("berrytools").setTabCompleter(this);
 
-        getLogger().info("BerryTools 1.0.0 enabled.");
+        getLogger().info("BerryTools 1.0.2 enabled.");
     }
 
     @Override
