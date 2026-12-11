@@ -5,7 +5,7 @@
     <modelVersion>4.0.0</modelVersion>
     <groupId>pl.berrysmp</groupId>
     <artifactId>BerryTools</artifactId>
-    <version>1.0.0</version>
+    <version>1.0.1</version>
     <name>BerryTools</name>
     <description>Admin GUI for enchanted tools and protective gear on BerrySMP</description>
 
@@ -31,7 +31,7 @@
     </dependencies>
 
     <build>
-        <finalName>BerryTools-1.0.0</finalName>
+        <finalName>BerryTools-1.0.1</finalName>
         <plugins>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>

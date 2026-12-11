@@ -35,7 +35,7 @@ public final class BerryToolsMenu implements Listener {
     public void openMain(Player player) {
         BerryToolsHolder holder = new BerryToolsHolder(
                 BerryToolsHolder.Screen.MAIN, null, null);
-        Inventory inventory = createInventory(holder, "&8BerryTools &7» &fMenu");
+        Inventory inventory = createInventory(holder, "&8BerryTools &7» &fMenu", 27);
         fill(inventory);
 
         inventory.setItem(11, menuItem(Material.NETHERITE_PICKAXE,
@@ -58,7 +58,7 @@ public final class BerryToolsMenu implements Listener {
         BerryToolsHolder holder = new BerryToolsHolder(
                 BerryToolsHolder.Screen.CATEGORY, category, null);
         Inventory inventory = createInventory(holder,
-                "&8BerryTools &7» " + category.getDisplayName());
+                "&8BerryTools &7» " + category.getDisplayName(), 54);
         fill(inventory);
 
         int index = 0;
@@ -82,7 +82,7 @@ public final class BerryToolsMenu implements Listener {
         BerryToolsHolder holder = new BerryToolsHolder(
                 BerryToolsHolder.Screen.PREVIEW, entry.category(), entry.id());
         Inventory inventory = createInventory(holder,
-                "&8Podgląd &7» " + entry.displayName());
+                "&8Podgląd &7» " + entry.displayName(), 27);
         fill(inventory);
 
         ItemStack preview = catalog.createItem(entry);
@@ -185,8 +185,8 @@ public final class BerryToolsMenu implements Listener {
         }
     }
 
-    private Inventory createInventory(BerryToolsHolder holder, String title) {
-        Inventory inventory = Bukkit.createInventory(holder, 54, color(title));
+    private Inventory createInventory(BerryToolsHolder holder, String title, int size) {
+        Inventory inventory = Bukkit.createInventory(holder, size, color(title));
         holder.setInventory(inventory);
         return inventory;
     }
@@ -196,7 +196,7 @@ public final class BerryToolsMenu implements Listener {
         for (int slot = 0; slot < inventory.getSize(); slot++) {
             inventory.setItem(slot, pane.clone());
         }
-        for (int row = 1; row <= 4; row++) {
+        for (int row = 1; row < inventory.getSize() / 9 - 1; row++) {
             inventory.setItem(row * 9, pane.clone());
             inventory.setItem(row * 9 + 8, pane.clone());
         }
